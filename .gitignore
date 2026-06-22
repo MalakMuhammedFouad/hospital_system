@@ -1,0 +1,8 @@
+.vs/
+bin/
+obj/
+.dart_tool/
+build/
+.vscode/
+*.user
+*.suo
